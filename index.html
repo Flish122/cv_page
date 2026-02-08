@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="styles.css">
+    <title>CV page</title>
+</head>
+<body>
+    <header class="header">
+        <img src="https://img.freepik.com/premium-vector/four-leaf-clover-icon-clipart-avatar-logotype-isolated-vector-illustration_955346-597.jpg" alt="avatar" class="avatar">
+        <h1 class="header__title">Yaroslav Kr | CV</h1>
+        <h2 class="header__subtitle">Frontend Developer</h2>
+    </header>
+
+
+    <main class="main">
+        <section class="skills">
+            <h3>Skills</h3>
+            <details>
+                <summary>Skills list</summary>
+                <ol>
+                    <li>1.HTML</li>
+                    <li>2.CSS</li>
+                    <li>3.JS</li>
+                    <li>4.REACT</li>
+                    <li>5.TS</li>
+                </ol>
+            </details>
+        </section>
+        <article class="article">
+            <h4>Short article about me</h4>
+
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus accusantium adipisci,
+                aspernatur aut cum dicta est magni nobis nostrum quaerat quas sapiente suscipit vero!
+                Accusamus accusantium ad aspernatur atque consequatur doloribus ea, eligendi error
+                excepturi fuga iure minima molestiae neque nobis optio soluta suscipit unde, vel
+                voluptatem voluptatum. Cum, eligendi!</p>
+        </article>
+
+        <section class="gallery">
+            <h3>Gallery</h3>
+            <img src="https://placehold.co/250x250" alt="placehold img">
+            <img src="https://placehold.co/250x250" alt="placehold img">
+            <img src="https://placehold.co/250x250" alt="placehold img">
+        </section>
+
+        <hr class="separator">
+        <section>
+            <iframe class="video" src="https://www.youtube.com/embed/N-Fa1tm3oz0?list=PLV9lBwGQ2FU1VOctyWifetyMMC-OTJ51e" title="24. Frontender[1.0] CV Page. Вёрстка первой страницы HTML, CSS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <section class="hobbies">
+            <h4>My hobbies</h4>
+
+            <details>
+                <summary>Hobbies</summary>
+
+                <ol>
+                    <li>Skiing</li>
+                    <li>Video editing</li>
+                    <li>Audio</li>
+                </ol>
+            </details>
+        </section>
+
+        <hr class="separator">
+
+        <section class="ed">
+            <table class="ed__table">
+                <thead>
+                    <tr>
+                        <th>School / University</th>
+                        <th>Profession</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>IT school 1</th>
+                        <th>Angular dev</th>
+                        <th>2019</th>
+                    </tr>
+                    <tr>
+                        <th>IT school 2</th>
+                        <th>React dev</th>
+                        <th>2020</th>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="quote">
+            <blockquote>
+                Действие - это единственный путь к успеху
+            </blockquote>
+        </section>
+        
+        <section class="interaction">
+            <form action="https://google.com" method="get" class="form" target="_blank">
+                <fieldset>
+                    <legend>Required fields</legend>
+
+                        <label for="firstName-id">First Name</label>
+                        <input type="text" name="firstName" id="firstName-id" required class="form__control"
+                        placeholder="firstName">
+
+                        <label for="LastName-id">Last Name</label>
+                        <input type="text" name="LastName" id="LastName-id" required class="form__control"
+                        placeholder="lastNmae">
+
+                        <label for="email-id">Email:</label>
+                        <input type="email" name="email" id="email-id" required class="form__control"
+                        placeholder="email">
+
+                </fieldset>
+                <br>
+                <textarea name="questions"  cols="30" rows="7" class="form__control control--text"
+                placeholder="your questions"></textarea>
+
+                <button type="submit" class="form__submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <hr class="separator">
+    <footer>
+        <address>
+            <br>
+            <a href="mailto:it@mail.ru" class="contact-link">it@mail.ru</a>
+            <br><br>
+            <a href="tel:+980456809549807" class="contact-link">+980456809549807</a>
+        </address>
+    </footer>
+</body>
+</html>
